@@ -39,6 +39,7 @@ public class Temperaturas {
                 break;
             case 3:
                 nombre = "miércoles";
+                break;// ERROR 1: faltaba el break y se seguía ejecutando el case 4, así que el miércoles salía como jueves
             case 4:
                 nombre = "jueves";
                 break;
