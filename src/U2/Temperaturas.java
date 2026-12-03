@@ -15,9 +15,10 @@ public class Temperaturas {
         for (int dia = 1; dia <= 7; dia++) {
             int temp = leerEntero(sc, "Temperatura del " + nombreDia(dia) + ": ", -30, 50);
             suma += temp;
-            if (temp > maxima)
+            if (temp > maxima) {
                 maxima = temp;
-            diaMaxima = dia;
+                diaMaxima = dia; // ERROR 2: el if no tenía llaves y esta línea se ejecutaba siempre, así que el día de la máxima acababa siendo el último
+            }
             if (esHelada(temp)) {
                 heladas++;
             }
